@@ -2,7 +2,7 @@
 
 FoV Lab · Undergraduate Researcher
 
-[Website](https://heyyjunn.github.io/) · [LinkedIn](https://www.linkedin.com/in/%EB%AF%BC%EC%A4%80-%EA%B9%80-8b2433352/) · [Email](mailto:xxanecdote@naver.com)
+[Website](https://heyyjunn.github.io/) · [GitHub](https://github.com/HeyyJunn) · [LinkedIn](https://www.linkedin.com/in/%EB%AF%BC%EC%A4%80-%EA%B9%80-8b2433352/) · [Email](mailto:xxanecdote@naver.com)
 
 ### Research Interests
 
